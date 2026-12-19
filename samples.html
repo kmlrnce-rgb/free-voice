@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>free-voice · voice samples</title>
+<style>
+  :root {
+    --bg: #f6f5f2; --card: #ffffff; --ink: #1d1d1f; --muted: #6b6b70; --line: #e4e2dd;
+    --own: #5b4bdb; --own-bg: #eeebfd; --studio: #0f7b6c; --studio-bg: #e3f4f1;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #141416; --card: #1e1e21; --ink: #f2f2f3; --muted: #a0a0a8; --line: #2e2e33;
+            --own: #a99dff; --own-bg: #2a2547; --studio: #5fd0bd; --studio-bg: #173430; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink);
+         font: 16px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 48px 20px 64px; }
+  h1 { font-size: 2rem; margin: 0 0 6px; letter-spacing: -0.02em; }
+  .lede { color: var(--muted); margin: 0 0 32px; max-width: 60ch; }
+  h2 { font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted);
+       margin: 36px 0 12px; }
+  .grid { display: grid; gap: 14px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 18px 20px; }
+  .top { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+  .name { font-size: 1.15rem; font-weight: 650; margin: 0; }
+  .tag { font-size: 0.75rem; font-weight: 600; padding: 3px 10px; border-radius: 999px; white-space: nowrap; }
+  .own .tag { color: var(--own); background: var(--own-bg); }
+  .studio .tag { color: var(--studio); background: var(--studio-bg); }
+  .desc { color: var(--muted); margin: 6px 0 14px; }
+  audio { width: 100%; height: 40px; }
+  .note { font-size: 0.9rem; color: var(--muted); border-top: 1px solid var(--line); margin-top: 40px; padding-top: 20px; }
+  code { font: 0.88em ui-monospace, "Cascadia Code", Consolas, monospace; background: var(--line);
+         padding: 1px 6px; border-radius: 5px; }
+  a { color: inherit; }
+</style>
+</head>
+<body>
+<main>
+  <h1>free-voice samples</h1>
+  <p class="lede">Short clips made with <a href="https://github.com/kmlrnce-rgb/free-voice">free-voice</a>,
+    a Claude Code skill for free Google Gemini text-to-speech. Press play to hear each voice.</p>
+
+  <h2>Designed voices: made from a one-line description</h2>
+  <div class="grid">
+    <div class="card own">
+      <div class="top"><p class="name">Energetic Young Gamer</p><span class="tag">Designed · energetic · 12 s</span></div>
+      <p class="desc">Around 20, bright and slightly raspy, fast and hyped like a gaming YouTuber.</p>
+      <audio controls preload="none" src="picker/gamer.wav"></audio>
+    </div>
+    <div class="card own">
+      <div class="top"><p class="name">Deep Calm Narrator</p><span class="tag">Designed · calm · 12 s</span></div>
+      <p class="desc">Late 40s, deep smooth bass, slow and calm like a nature documentary.</p>
+      <audio controls preload="none" src="picker/deep.wav"></audio>
+    </div>
+    <div class="card own">
+      <div class="top"><p class="name">Hype Storyteller</p><span class="tag">Designed · suspense to hype · 12 s</span></div>
+      <p class="desc">30s, low rich voice; calm suspense, then punchy on the big reveal.</p>
+      <audio controls preload="none" src="picker/hype.wav"></audio>
+    </div>
+  </div>
+
+  <h2>Studio voices: built into Gemini, shaped with a style</h2>
+  <div class="grid">
+    <div class="card studio">
+      <div class="top"><p class="name">Charon</p><span class="tag">Studio · "calm documentary" · 10 s</span></div>
+      <p class="desc">Informative, steady narrator.</p>
+      <audio controls preload="none" src="picker/charon.wav"></audio>
+    </div>
+    <div class="card studio">
+      <div class="top"><p class="name">Puck</p><span class="tag">Studio · "excited young gamer" · 8 s</span></div>
+      <p class="desc">Upbeat and lively.</p>
+      <audio controls preload="none" src="picker/puck.wav"></audio>
+    </div>
+  </div>
+
+  <p class="note">Designed voices are created with <code>python voice.py design</code> and are saved to the
+    Google project that made them, so design your own. Studio voices work for everyone:
+    <code>python voice.py say "Hello" -v Puck -s "excited"</code>.</p>
+</main>
+</body>
+</html>

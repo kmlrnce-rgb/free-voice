@@ -8,6 +8,8 @@ A Claude Code skill that makes voiceovers and narration (WAV) for free with Goog
 - Inline audio tags such as `<sigh>`, `<laugh>`, `<whispers>` and `<short pause>`
 - A "pick a voice" page to compare samples side by side
 
+**[▶ Listen to voice samples](https://kmlrnce-rgb.github.io/free-voice/samples.html)**
+
 ## Used by
 
 **manhwa-recap**: manhwa recap Shorts for Panel One Studios (private for now).
