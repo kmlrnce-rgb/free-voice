@@ -367,8 +367,10 @@ def cmd_page(a):
     import html
     items = load_json(a.list, [])
     out = []
+    base_dir = os.path.dirname(os.path.abspath(a.list))
     for it in items:
-        with open(it["wav"], "rb") as f:
+        wav = it["wav"] if os.path.isabs(it["wav"]) else os.path.join(base_dir, it["wav"])  # relative = next to the list
+        with open(wav, "rb") as f:
             b64 = base64.b64encode(f.read()).decode()
         n = html.escape(it["name"])
         out.append(f'<div class="v"><div class="k">{html.escape(it.get("kind", ""))}</div><h2>{n}</h2>'

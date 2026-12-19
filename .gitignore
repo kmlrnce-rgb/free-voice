@@ -2,3 +2,5 @@ key.txt
 usage.json
 test.wav
 __pycache__/
+config.json
+voices.json

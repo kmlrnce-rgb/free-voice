@@ -38,7 +38,7 @@ It counts in usage.json (resets at midnight Pacific). On HTTP 429 it waits if th
 1. Ask in one line what they want.
 2. Design 3 own voices from 3 different fitting descriptions (previews into `picker/`).
 3. Make 2 fitting studio samples with `-m gemini-2.5-flash-preview-tts` (short text).
-4. Write `picker/list.json` (`[{name, kind, desc, wav}]`), run `python voice.py page picker/list.json`, open voices.html and wait.
+4. Write `picker/list.json` (`[{name, kind, desc, wav}]`, wav as a file name next to the list), run `python voice.py page picker/list.json`, open voices.html and wait.
 5. `python voice.py default "PICK"`, and delete the own voices that were not picked.
 
 ## API notes (if something breaks, read https://ai.google.dev/gemini-api/docs/speech-generation)
