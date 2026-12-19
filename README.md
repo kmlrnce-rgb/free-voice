@@ -13,8 +13,6 @@ A Claude Code skill that makes voiceovers and narration (WAV) for free with Goog
 | Skill | Repo |
 |---|---|
 | **manhwa-recap**: manhwa recap Shorts for Panel One Studios | [kmlrnce-rgb/manhwa-recap](https://github.com/kmlrnce-rgb/manhwa-recap) |
-| **mc-explainer**: Minecraft explainer Shorts | not on GitHub yet |
-
 ## Install
 
 ```powershell
