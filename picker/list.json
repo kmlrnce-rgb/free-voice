@@ -1,0 +1,7 @@
+[
+  {"name": "Deep Calm Narrator", "kind": "Own voice · deep calm", "desc": "Late 40s, deep smooth bass, slow and calm like a nature documentary.", "wav": "C:/Users/My PC/.claude/skills/free-voice/picker/deep.wav"},
+  {"name": "Hype Storyteller", "kind": "Own voice · mix of both", "desc": "30s, low rich voice; calm suspense, then punchy on the big reveal.", "wav": "C:/Users/My PC/.claude/skills/free-voice/picker/hype.wav"},
+  {"name": "Energetic Young Gamer", "kind": "Own voice · energetic", "desc": "Around 20, bright and slightly raspy, fast and hyped like a gaming YouTuber.", "wav": "C:/Users/My PC/.claude/skills/free-voice/picker/gamer.wav"},
+  {"name": "Charon", "kind": "Studio voice · calm", "desc": "Informative, steady narrator (sample made with a 'calm documentary' style).", "wav": "C:/Users/My PC/.claude/skills/free-voice/picker/charon.wav"},
+  {"name": "Puck", "kind": "Studio voice · energetic", "desc": "Upbeat and lively (sample made with an 'excited young gamer' style).", "wav": "C:/Users/My PC/.claude/skills/free-voice/picker/puck.wav"}
+]
